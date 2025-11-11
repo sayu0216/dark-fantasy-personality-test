@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ダークファンタジー診断</title>
+ 
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #1a001a;
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+  color: crimson;
+}
+    
+   
+    label {
+  display: block;             /* ブロック化して幅いっぱいに */
+  border: 2px solid crimson; /* 枠線 */
+  border-radius: 8px;        /* 角丸 */
+  padding: 10px;             /* 内側の余白 */
+  margin-bottom: 10px;       /* 下の余白 */
+  cursor: pointer;           /* マウスが乗ったらポインターに */
+  background-color: #330033; /* 背景色 */
+  transition: background-color 0.3s ease;
+}
+
+label:hover {
+  background-color: #4d004d; /* ホバー時の色変化 */
+}
+
+input[type="radio"] {
+  margin-right: 10px;        /* ラジオボタンとテキストの間の余白 */
+}
+
+  </style>
+
+  </head>
+  <body>
+    <div class="container"></div>
+<h1>あなたはなにタイプ？</h1>
+<p>11問の質問に答えてあなたの本当の姿を診断します。</p>
+
+<h2>↓診断を始める↓</h2>
+<!--質問一覧-->
+<div id ="questions">
+  <form id ="quizFrom">
+    <p>1.夜の街に出かけるなら、どこに向かう？</p>
+    <label><input type="radio" name="q1" value="1"> 古い城の地下室
+    </label><br><br>
+
+    <label><input type="radio" name="q1" value="2">月明りの森
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q1" value="3">静かな図書館
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q1" value="4">家で読書
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q1" value="5">墓地
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q1" value="6">廃屋
+    </label><br><br>
+
+    <!--質問２-->
+    <p>2.あなたの「力の源」は？</p>
+<label><input type="radio" name="q2" value="1">権力と支配
+    </label><br><br>
+
+    <label><input type="radio" name="q2" value="2">情熱と欲望
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q2" value="3">魔術と知識
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q2" value="4">仲間との絆
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q2" value="5">運命と死の法則
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q2" value="6">恐怖と混乱
+    </label><br><br>
+   
+ <!--質問3-->
+    <p>3.夜の散歩中、道に黒猫が座っていた。あなたはどうする？</p>
+<label><input type="radio" name="q3" value="1">手招きして従わせる
+    </label><br><br>
+
+    <label><input type="radio" name="q3" value="2">ゆっくり近づき、目を合わせる
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q3" value="3">そっと撫でてから去る
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q3" value="4">飼い主を探してあげる
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q3" value="5">黙って通り過ぎる
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q3" value="6">驚かせて追い払う
+    </label><br><br>
+
+<!--質問4-->
+    <p>4.友達が悩んでいるとき</p>
+<label><input type="radio" name="q4" value="1">力強く導く
+    </label><br><br>
+
+    <label><input type="radio" name="q4" value="2">そっと寄り添う
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q4" value="3">助言や知識を与える
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q4" value="3">話を聞くだけに徹する
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q4" value="4">必要なことだけを静かに伝える
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q4" value="5">相手の反応を試すように接する
+    </label><br><br>
+
+
+<!--質問5-->
+    <p>5.初対面の人と話すとき</p>
+<label><input type="radio" name="q5" value="1">自分の存在感を強く出す
+    </label><br><br>
+
+    <label><input type="radio" name="q5" value="2">相手との距離を詰める
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q5" value="3">相手の性格を探る
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q5" value="4">笑顔で自己紹介
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q5" value="5">必要最低限の会話だけ
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q5" value="6">無言で相手を観察
+    </label><br><br>
+
+<!--質問6-->
+    <p>6.仲良くなりたい人がいるとき</p>
+<label><input type="radio" name="q6" value="1">権威や実力をアピールする
+    </label><br><br>
+
+    <label><input type="radio" name="q6" value="2">自然な接触を増やす
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q6" value="3">相手の好みを事前に調べて話題にする
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q6" value="4">少しずつ距離を縮める
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q6" value="5">相手から声を掛けられるのを待つ
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q6" value="6">予想外の行動で印象を残す
+    </label><br><br>
+
+<!--質問7-->
+    <p>7.買い物に行くとき、何を重視する？</p>
+<label><input type="radio" name="q7" value="1">高級感やブランド
+    </label><br><br>
+
+    <label><input type="radio" name="q7" value="2">夜に映えるアイテム
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q7" value="3">使える材料や道具
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q7" value="4">実用性とコスパ
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q7" value="5">静かな場所での買い物
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q7" value="6">少人数の店舗や穴場
+    </label><br><br>
+
+<!--質問8-->
+    <p>8.疲れたとき、あなたはどうリラックスする？</p>
+<label><input type="radio" name="q8" value="1">豪華なバスタブでゆっくり過ごす
+    </label><br><br>
+
+    <label><input type="radio" name="q8" value="2">静かな夜を散歩する
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q8" value="3">ハーブティーを飲みながら本を読む
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q8" value="4">友達とおしゃべりする
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q8" value="5">静かな場所で一人過ごす
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q8" value="6">運動やストレッチをする
+    </label><br><br>
+
+<!--質問9-->
+    <p>9.夜中に目が覚めたらどうする？ </p>
+<label><input type="radio" name="q9" value="1">窓の外をじっと見つめる
+    </label><br><br>
+
+    <label><input type="radio" name="q9" value="2">部屋の影を確認する
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q9" value="3">枕元の本を手に取る
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q9" value="4">トイレや水を飲みに行く
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q9" value="5">静かに横になって目を閉じる
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q9" value="6">音や物音に敏感になる
+    </label><br><br>
+
+<!--質問10-->
+    <p>10.食事を食べる時、あなたはどうする？</p>
+<label><input type="radio" name="q10" value="1">ゆっくり味わいながら会話も楽しむ
+    </label><br><br>
+
+    <label><input type="radio" name="q10" value="2">相手の反応を見ながら一緒に食べる
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q10" value="3">食材や香りをじっくり確かめてから食べる
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q10" value="4">温かいうちに手早く食べる
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q10" value="5">静かに黙って食べる
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q10" value="6">食べ方や順番を自分なりに変える
+    </label><br><br>
+
+    <!--質問11-->
+    <p>11. 家のチャイムが鳴ったが、モニターに誰も映っていない。どうする？ </p>
+<label><input type="radio" name="q11" value="1">ドアを開けて確認する
+    </label><br><br>
+
+    <label><input type="radio" name="q11" value="2">カーテンの隙間から外を見る
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q11" value="3">スマホで外の様子を撮影する
+    </label><br><br>
+
+     
+    <label><input type="radio" name="q11" value="4">誰かかもしれないと声をかける
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q11" value="5">無視して何もしない
+    </label><br><br>
+
+    
+    <label><input type="radio" name="q11" value="6">静かにドアのすぐ近くまで行く
+    </label><br><br>
+
+
+<!--質問欄終わり-->
+<br>
+<button type="button" id="resultBtn">診断結果</button>
+</form>
+</div>
+
+<p id="result"></p>
+
+<script>
+
+  document.getElementById("resultBtn"). addEventListener ("click", function() {
+    let totalQuestions = 11; //質問数 
+    let counts = [0,0,0,0,0,0];
+  
+    //未回答チェック
+    for (let i =1;i <= totalQuestions; i++){
+      let selected = document.querySelector(`input[name="q${i}"]:checked`);
+      if (!selected){
+        alert(`質問${i}が未回答です。すべて回答してください。`);
+        return; //ここで処理をとめる
+      }
+      let val = parseInt(selected.value);
+      counts[val - 1]++;
+    }
+
+    //一番多いキャラを決定
+    let maxCount = Math.max(...counts);
+    let winnerIndex = counts.indexOf(maxCount) + 1;
+
+    //結果ページ
+    const resultPages = [
+      "dracula.html",
+      "vampire.html",
+      "witch.html",
+      "human.html",
+      "sinigami.html",
+      "killer.html"
+    ];
+    
+  // 結果ページにデータを渡す（URLにパラメータを追加）
+       location.href = `${resultPages[winnerIndex - 1]}?type=${winnerIndex}`;
+});
+</script>
+<!--終わり-->
+  </body>
+</html>
